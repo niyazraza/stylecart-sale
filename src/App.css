@@ -1,0 +1,85 @@
+/* Reset + Base Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+  width: 100vw;
+  min-height: 100vh;
+  overflow-x: hidden; /* horizontal scroll hatane ke liye */
+  box-sizing: border-box;
+}
+
+/* App wrapper - full width */
+.app {
+  width: 100vw;       /* poore viewport ki width lega */
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Header full width */
+.header {
+  background: #2c50c8;
+  color: rgb(250, 248, 248);
+  text-align: center;
+  padding: 1.5rem;
+  border-radius: 0;        /* puri screen stretch karne ke liye corners flat */
+  margin-bottom: 1.5rem;
+  width: 100%;
+}
+
+.header h1 {
+  margin: 0; /* fix: margin 10 ki jagah 0 kiya */
+}
+
+/* Filters box */
+.filters {
+  background: rgb(255, 255, 255);
+  padding: 1.2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 1.5rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.filters p {
+  font-weight: bold;
+  margin-bottom: 0.8rem;
+  color: #04021a;
+}
+
+/* Categories button group */
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.categories button {
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 20px;
+  cursor: pointer;
+  background: #73e853;
+  transition: all 0.3s ease;
+}
+
+.categories button.active {
+  background: #334fef;
+  color: rgb(240, 238, 238);
+  font-weight: bold;
+}
+
+/* Search box */
+.filters input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
